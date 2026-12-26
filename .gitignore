@@ -1,0 +1,11 @@
+/assets/
+/build/
+/.venv/
+__pycache__/
+*.pyc
+*.prg
+*.d64
+*.vsf
+*.zip
+!/release/raid-on-fort-knox-c64-1.0.zip
+.DS_Store

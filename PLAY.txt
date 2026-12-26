@@ -1,0 +1,59 @@
+RAID ON FORT KNOX
+Commodore 64  |  Standard Edition
+
+LOADING
+
+In VICE, autostart the PRG or the D64. On a C64 with a disk drive, put
+the game disk in drive 8 and type these commands on separate lines.
+
+    LOAD"FORT KNOX",8,1
+    RUN
+
+The entire game loads in one go. You can remove the disk after loading.
+
+CONTROLS
+
+Connect a joystick to port 2, or play with the C64 keyboard.
+
+    SPACE       Choose a starting level from 1 to 4
+    F1 or FIRE  Start the game
+    C           Hold on the title screen to read the credits
+
+                   P
+                 L   ;
+                   .
+
+P moves up, L moves left, semicolon moves right and period moves down.
+You keep moving after releasing a key. Hold the next direction as you
+approach a turn. A joystick direction takes priority over a key.
+
+On the title screen, the two unshifted cursor keys adjust the horizontal
+and vertical position of the picture.
+
+THE RAID
+
+Leave the dollar sign at the top right by moving down the shaft.
+Take a bar from one of the three vaults on the left. A full gold block
+holds two bars. A thin gold strip holds one.
+
+You turn green when you pick up a bar. Take it back to the dollar sign.
+The time left on the bottom bar becomes your score for that delivery.
+Guards speed up when you carry gold. If time runs out, they reach top
+speed. You can still deliver the gold.
+
+Empty all three vaults for a bonus of 100 points per guard. The next
+maze adds a guard and one bar per vault. The limit is seven guards
+and seven bars in each vault. At that point each vault holds a reserve
+bar that can refill the last gold block.
+
+You start with three lives. If a guard catches you, the bar you were
+carrying goes back to its vault. Delivered gold stays banked. The high
+score lasts until you reset the computer or reload the game.
+
+CREDITS
+
+Original VIC-20 game developed by John Moynihan.
+Original game (C) Commodore 1982.
+
+Built with Oscar64 by drmortalwombat and contributors.
+See GPL-3.0.txt for the license supplied with Oscar64.
